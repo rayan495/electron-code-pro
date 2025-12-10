@@ -56,7 +56,6 @@ electron-code-pro/
 │ ├─ renderer.js # Renderer logic
 │ ├─ index.html # UI layout
 │ └─ styles.css # Styling
-├─ cm/ # CodeMirror library
 ├─ package.json
 └─ README.md
 
